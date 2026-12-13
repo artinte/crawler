@@ -19,7 +19,7 @@
 
 频道配置位于 `config/youtube_channel.json`。API Key 通过环境变量 `YOUTUBE_API_KEY` 配置，不要提交密钥或真实的 `.env` 文件。
 
-安装 YouTube 服务依赖：
+在仓库根目录安装 YouTube 服务依赖：
 
 ```bash
 pip install -r requirements-youtube.txt

@@ -48,8 +48,6 @@ class ConfigRequest(BaseModel):
     # YouTube API 网络配置
     proxy: str | None = None
 
-    timeout: int | None = None
-
 
 # ============================================================
 # Status
@@ -116,7 +114,6 @@ def update_config(
             save_description=request.save_description,
             notification_enabled=(request.notification_enabled),
             proxy=request.proxy,
-            timeout=request.timeout,
         )
 
         return {
