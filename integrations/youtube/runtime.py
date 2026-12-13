@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from integrations.youtube.service import YouTubeService
+from crawler.integrations.youtube.service import YouTubeService
 
 _service: YouTubeService | None = None
 

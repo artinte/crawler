@@ -3,7 +3,7 @@ from __future__ import annotations
 from fastapi import APIRouter, Query
 from pydantic import BaseModel
 
-from integrations.youtube.runtime import require_youtube
+from crawler.integrations.youtube.runtime import require_youtube
 
 router = APIRouter(
     prefix="/api/youtube",

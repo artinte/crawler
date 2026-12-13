@@ -47,7 +47,7 @@ def load_standalone_channels() -> list[dict]:
     传给 Monitor。
     """
 
-    project_root = Path(__file__).resolve().parents[2]
+    project_root = Path(__file__).resolve().parents[1]
 
     config_file = project_root / "config" / "youtube_channel.json"
 
