@@ -22,7 +22,13 @@ sources -> crawler -> filter/process -> summary -> generator -> publisher/notifi
 
 ## 开发说明
 
-本次迁移保留原有代码目录与实现，不在迁移过程中改变采集逻辑。后续再逐步补齐依赖管理、配置样例、运行入口和自动化测试。
+本次迁移保留原有采集模块，并补回独立运行入口与 RSS 测试。安装项目依赖：
+
+```bash
+pip install -r requirements.txt
+```
+
+运行入口位于 `tools/crawler.py`。雪球自动评论会尝试使用可选的股票代码映射工具；未安装该工具时，采集、摘要等其他流程仍可独立使用。
 
 ## 来源
 
